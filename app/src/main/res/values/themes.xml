@@ -1,0 +1,21 @@
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#161716</item>
+        <item name="android:colorBackground">#161716</item>
+        <item name="android:textColorPrimary">#F2EFE9</item>
+        <item name="android:statusBarColor">#161716</item>
+        <item name="android:navigationBarColor">#161716</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="DarkDialog" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">#1E1F1E</item>
+        <item name="android:colorBackgroundFloating">#1E1F1E</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:colorBackground">#1E1F1E</item>
+        <item name="android:textColorPrimary">#F2EFE9</item>
+        <item name="android:textColorSecondary">#C9C4B8</item>
+        <item name="android:colorAccent">#E8A15C</item>
+    </style>
+</resources>
