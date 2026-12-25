@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'iq.aqeel.sillybunnygecko'
+    compileSdk 37
+    compileSdkMinor 2
+    defaultConfig {
+        applicationId 'iq.aqeel.sillybunnygecko'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '0.1.0'
+        ndk { abiFilters 'arm64-v8a' }
+    }
+    buildTypes { release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' } }
+    packaging { jniLibs { useLegacyPackaging true } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    compileOnly 'androidx.annotation:annotation:1.9.1'
+    implementation 'org.mozilla.geckoview:geckoview-arm64-v8a:162.0.20261218144139'
+    implementation 'androidx.core:core:1.20.0'
+}
