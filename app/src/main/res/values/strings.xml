@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">SillyBunny</string>
+    <string name="before_unload_title">مغادرة الصفحة؟</string>
+    <string name="before_unload_message">قد لا تُحفظ التغييرات التي أجريتها.</string>
+    <string name="before_unload_leave_page">مغادرة</string>
+    <string name="before_unload_stay">بقاء</string>
+    <string name="cancel">إلغاء</string>
+    <string name="clear_field">مسح</string>
+    <string name="folder_upload_confirm_accept">رفع</string>
+    <string name="folder_upload_confirm_cancel">إلغاء</string>
+    <string name="folder_upload_message">رفع هذا المجلد؟</string>
+    <string name="folder_upload_title">رفع مجلد</string>
+    <string name="ok">حسناً</string>
+    <string name="password">كلمة السر</string>
+    <string name="repost_confirm_cancel">إلغاء</string>
+    <string name="repost_confirm_message">إعادة إرسال البيانات؟</string>
+    <string name="repost_confirm_resend">إعادة إرسال</string>
+    <string name="repost_confirm_title">تأكيد</string>
+    <string name="stop">إيقاف</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="wait">انتظار</string>
+</resources>
